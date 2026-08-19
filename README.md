@@ -63,23 +63,6 @@ That’s all about me. Thank you!
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
 
-
----
-
-
-## 📊 GitHub Analytics
-
-<!-- ![OmmPrakash-07 GitHub Stats](https://github-readme-stats.vercel.app/api?username=OmmPrakash-07&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OmmPrakash-07&layout=compact&theme=radical) -->
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SNEHASISHBARIK&theme=radical" alt="GitHub Streak" />
-</p>
-
-![SNEHASISHBARIK's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=OmmPrakash-07&theme=github-compact)
-
-
----
-
 <!--## 🌐 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omm-prakash-parida/)
